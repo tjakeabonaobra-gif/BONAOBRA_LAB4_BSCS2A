@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Inventory Manager</title>
+  <link rel="stylesheet" href="problemset_3.css" />
+</head>
+<body>
+
+  <h2>Book Inventory Manager</h2>
+
+  <!-- Form to add a book -->
+  <input type="text" id="title" placeholder="Book Title" />
+  <input type="text" id="author" placeholder="Author" />
+  <input type="number" id="stock" placeholder="Stock" />
+  <button onclick="addBook()">Add Book</button>
+
+  <!-- Controls -->
+  <div id="controls">
+    <button onclick="filterBooks()">Filter (Zero Stock)</button>
+    <button onclick="sortBooks()">Sort</button>
+    <button onclick="resetView()">Reset</button>
+    <input type="text" id="search" placeholder="Search books..." oninput="searchBooks()" />
+    <button onclick="toggleView()">Toggle View</button>
+  </div>
+
+  <!-- Display area -->
+  <div id="list"></div>
+
+  <!-- Summary section -->
+  <div id="summary"></div>
+
+  <script src="problemset_3.js"></script>
+</body>
+</html>

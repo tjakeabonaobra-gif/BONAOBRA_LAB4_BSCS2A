@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Book Tracker</title>
+    <!-- Display for the DOM -->
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .book { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+    .highlight { background-color: #ffe6e6; color: red; }
+  </style>
+</head>
+<body>
+
+  <h2>My Book Tracker</h2>
+
+  <!-- Form to add a book -->
+  <input type="text" id="title" placeholder="Book Title" />
+  <input type="text" id="author" placeholder="Author" />
+  <input type="number" id="stock" placeholder="Stock" />
+  <button onclick="addBook()">Add Book</button>
+
+  <!-- Live search -->
+  <input type="text" id="search" placeholder="Search books..." oninput="searchBooks()" />
+
+  <!-- Where books will be listed -->
+  <div id="bookList"></div>
+
+</body>
+
+<script src="practice.js"></script>
+
+</html>
